@@ -37,7 +37,7 @@ Overall, each user feedback response could be considered successful with only mi
 **Recommendations:**
 
 * Implement the first design pattern as the overall layout for the application.
-* Add additional whitespace to content to allow improved legibility and an improved legibility.
+* Add additional white-space to content to allow improved readability and an improved legibility.
  
 # Design Pattern 1 - Grid View
 **Result: somewhat successful**
