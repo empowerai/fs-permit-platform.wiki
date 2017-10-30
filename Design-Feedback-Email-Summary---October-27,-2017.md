@@ -21,8 +21,10 @@ Overall, each user feedback response could be considered successful with only mi
 * All users could identify the page location within the left sidebar TOC navigation in pattern 1.
 * One user suggested using a viewer rating system to determine the most popular tree species.
  
+
 # Results and insights
  
+
 # Design Pattern 1
 **Result: successful**
 * Two users had difficulty locating the name of the selected districts within the header.
