@@ -65,5 +65,5 @@ Overall, each user feedback response could be considered successful with only mi
 **Recommendations:**
 
 * Make the page title "Tree Species" and remove the "Christmas tree permit"
-Retain white-space in content design
+* Retain white-space in content design
 * Keep labels to identify the prohibited tree species
