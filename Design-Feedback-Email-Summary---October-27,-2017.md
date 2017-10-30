@@ -15,11 +15,11 @@ Each user was asked for feedback via email on their initial thoughts and comment
  
 # General outcome
 Overall, each user feedback response could be considered successful with only minor issues or confusion.
-Two users were confused on where to purchase a permit and its navigation within the design.
-Three of the five users preferred the 2-column layout structure and design of the first pattern.
-Three users had confusion with the page title.
-All users could identify the page location within the left sidebar TOC navigation in pattern 1.
-One user suggested using a viewer rating system to determine the most popular tree species.
+* Two users were confused on where to purchase a permit and its navigation within the design.
+* Three of the five users preferred the 2-column layout structure and design of the first pattern.
+* Three users had confusion with the page title.
+* All users could identify the page location within the left sidebar TOC navigation in pattern 1.
+* One user suggested using a viewer rating system to determine the most popular tree species.
  
 # Results and insights
  
