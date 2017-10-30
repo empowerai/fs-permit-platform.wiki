@@ -4,7 +4,7 @@ To obtain feedback on possible design pattern considerations for the layout of t
 # Test session details
 * 10 users emailed.
 * 1 user design feedback session performed.
-* Feedback gathered on volunteers from an initial email outreach from 18F
+* Feedback gathered on volunteers from an initial email outreach from 18F.
 * Each user was asked to respond within a 48 hour time period from receiving the request for feedback email.
 * All users were sent an email containing three different design patterns under consideration for the layout of the  Tree Species page within the application.
 
