@@ -1,29 +1,25 @@
 # Purpose
 To test the initial menu, navigation, tree species page and tree cutting pages.
  
-# Test session details
+## Test session details
 * 5 testers scheduled.
 * 5 total testing sessions performed.
 * Testers volunteered from an initial email outreach request. 
 * Each testing session was scheduled for 1 hour and all 5 sessions lasted between 30-45 minutes.
  
-# Session overview
+## Session overview
 Each tester was asked about their first impressions of the website and to  complete several simple tasks relating to locating information within the content. 
 
-# General outcome
+## General outcome
 * Most users were confused about their location on the page when scrolling. This was likely due to the sticky header covering section headings and the menu not selecting the proper item when its anchor was reached in the page. 
 * Some users thought key or important information was difficult to find and often overlooked when located within bulleted lists. 
 * All users suggested the use of more graphics.
 
 
 # Results and insights
- 
 
 
-
-
-
-# Sticky title bar
+## Sticky title bar
 
 **Result: unsuccessful**
 
@@ -38,7 +34,7 @@ Each tester was asked about their first impressions of the website and to  compl
 * Move permit dates on to the guidelines page.
  
 
-# Single page scrolling
+## Single page scrolling
 
 **Result: unsuccessful**
 
@@ -49,7 +45,7 @@ Each tester was asked about their first impressions of the website and to  compl
 * Change the single scrolling page layout to multiple pages broken by menu item or clearly break the sections by adding space in-between them (and possibly a horizontal line)
  
  
-# Page graphics
+## Page graphics
 
 **Result: mostly successful**
 
@@ -62,7 +58,7 @@ Each tester was asked about their first impressions of the website and to  compl
 * When using graphics within bullet points, make sure they line up to their corresponding item adjacently.
 
 
-# Prohibited or key information
+## Prohibited or key information
 
 **Result: unsuccessful**
 
@@ -76,7 +72,7 @@ Each tester was asked about their first impressions of the website and to  compl
 * Highlight or move prohibited and key information to the top of the page.
 
 
-# Menu items
+## Menu items
 
 **Result: somewhat successful**
 
