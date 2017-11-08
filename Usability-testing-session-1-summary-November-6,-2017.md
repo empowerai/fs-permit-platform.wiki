@@ -4,7 +4,7 @@ To test the initial menu, navigation, tree species page and tree cutting pages.
 ## Test session details
 * 5 testers scheduled.
 * 5 total testing sessions performed.
-* Testers were members of the public who were recruited from the teams friends and family. 
+* Testers were members of the public who were recruited via email from the project team's friends and family. 
 * Each testing session was scheduled for 1 hour and all 5 sessions lasted between 30-45 minutes.
  
 ## Session overview
