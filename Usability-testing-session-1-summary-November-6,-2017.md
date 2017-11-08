@@ -8,7 +8,7 @@ To test the initial menu, navigation, tree species page and tree cutting pages.
 * Each testing session was scheduled for 1 hour and all 5 sessions lasted between 30-45 minutes.
  
 ## Session overview
-Each tester was asked about their first impressions of the website and to  complete several simple tasks relating to locating information within the content. For the simple tasks, users were provided a scenario and then asked to locate information for the following:
+Each tester was asked about their first impressions of the website and to  complete several simple tasks relating to locating information within the content. For the simple tasks, users were provided a different scenario and then asked to locate information for the following:
 * Tree stump height requirements
 * Maximum height rules for a tree to be harvested
 * Significance of blue paint on a tree's bark
@@ -27,7 +27,7 @@ Each tester was asked about their first impressions of the website and to  compl
 **Result: unsuccessful**
 
 * Four of the five users failed to identify the name of the National Forest they were currently browsing. This was likely due to the position and font size used in the sticky header. Three of the users eventually identified the name after completing one or two tasks.
-* Three of the five users found the dates to be useful and would prefer them to be visible on all pages.
+* Three of the five users found the dates located in the sticky header to be useful and would prefer them to be visible on all pages.
 * Four users agreed that the dates should be visible on the guidelines page if removed from the sticky header.
 * Two users became confused about where they were on the page due to the sticky header. The header would cover and hide the heading or title when a user selected a menu item and the page auto-scrolled to its location.
 
@@ -66,7 +66,7 @@ Each tester was asked about their first impressions of the website and to  compl
 **Result: unsuccessful**
 
 * All users had issues with locating specific key pieces of information.
-* Three users commented that key or important information was buried within the bulleted lists. One user said “It’s not easy to see in this information, I thought it would be under Tree selection. It’s buried in here, and I couldn’t tell” when tasked with finding the significance of blue painted bark. Another stated "There is too much information here and the important pieces seem to be buried within bulleted lists." 
+* Three users commented that key or important information they were tasked with locating was buried within the bullet lists. One user stated “It’s not easy to see in this information, I thought it would be under "How to choose your tree". It’s buried in here, and I completely overlooked it” when tasked with finding the significance of blue painted bark. Another user stated "There is too much information here and the important pieces seem to be buried within the bullet lists." 
 * One user expected the tree descriptions to contain warnings and other important information. (for example, designated as a wildlife tree)
 
 
