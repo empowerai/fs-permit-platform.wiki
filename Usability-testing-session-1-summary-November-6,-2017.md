@@ -28,7 +28,7 @@ Each tester was asked about their first impressions of the website and to  compl
 
 * Four of the five users failed to identify the name of the National Forest they were currently browsing. This was likely due to the position and font size used in the sticky header. Three of the users eventually identified the name after completing one or two tasks.
 * Three of the five users found the dates to be useful and would prefer them to be visible on all pages.
-*Four users agreed that the dates should be visible on the guidelines page if removed from the sticky header.
+* Four users agreed that the dates should be visible on the guidelines page if removed from the sticky header.
 * Two users became confused about where they were on the page due to the sticky header. The header would cover and hide the heading or title when a user selected a menu item and the page auto-scrolled to its location.
 
 **Recommendations:**
