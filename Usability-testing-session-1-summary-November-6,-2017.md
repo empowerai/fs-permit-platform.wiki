@@ -4,11 +4,14 @@ To test the initial menu, navigation, tree species page and tree cutting pages.
 ## Test session details
 * 5 testers scheduled.
 * 5 total testing sessions performed.
-* Testers volunteered from an initial email outreach request. 
+* Testers were members of the public who were recruited from the teams friends and family. 
 * Each testing session was scheduled for 1 hour and all 5 sessions lasted between 30-45 minutes.
  
 ## Session overview
-Each tester was asked about their first impressions of the website and to  complete several simple tasks relating to locating information within the content. 
+Each tester was asked about their first impressions of the website and to  complete several simple tasks relating to locating information within the content. For the simple tasks, users were provided a scenario and then asked to locate information for the following:
+* Tree stump height requirements
+* Maximum height rules for a tree to be harvested
+* Significance of blue paint on a tree's bark
 
 ## General outcome
 * Most users were confused about their location on the page when scrolling. This was likely due to the sticky header covering section headings and the menu not selecting the proper item when its anchor was reached in the page. 
