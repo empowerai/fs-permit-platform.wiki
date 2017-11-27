@@ -1,5 +1,5 @@
 # Purpose
-To test the find a forest search and forest district maps along with the location of prohibited and restricted tree cutting areas within the forest
+To test the find a forest search and forest district maps along with the location of prohibited and restricted tree cutting areas within the forest.
  
 ## Test session details
 * 4 testers scheduled.
@@ -40,8 +40,7 @@ Each tester was asked questions based around finding a forest, forest maps, dist
 **Result: somewhat successful**
 
 * All users expected a link to easily print the available maps from the page.
-* One user was frustrated when selecting the "view larger map" links. When selected the maps were the same size as previously with no new detail. 
-* One user requested the view larger mapping feature to have zoom in/out capabilities.
+* One user was frustrated when selecting the "view larger map" links. When selected the maps were the same size as previously with no new detail. They also suggested the larger maps feature to have zoom in/out capabilities.
 * One user looked for surrounding cities when tasked with finding a map.
 * One user suggested maps be shown in reference to their location within a state or country. They would like to have seen a state/country and then where the forest is located within that state/country to show its relevant location.
 
