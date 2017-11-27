@@ -5,10 +5,28 @@ To test the find a forest search and forest district maps along with the locatio
 * 4 testers scheduled.
 * 3 total testing sessions performed.
 * Testers were members of the public who were recruited via email from the project team's friends and family. 
+* Sessions were conducted via zoom meeting online using webcams.
 * Each testing session was scheduled for 30 minutes and all 3 sessions lasted between 30-45 minutes.
  
 ## Session overview
-Each tester was asked questions based around finding a forest, forest maps, districts, content searching and navigation. They were also asked to complete several simple tasks relating to prohibited tree cutting areas within the content. For the simple tasks, users were provided a scenario and then asked to locate information for the following:
+In general, all participants found the website to be straightforward, easy to navigate and would recommend to someone to use when searching for Christmas tree permit information. 
+
+The sessions did identify a few minor problems:
+* Lack of an integrated site search 
+* Lack of printing capabilities on available district maps
+* Lack of more detailed maps for districts with clearly defined designated tree cutting areas
+* Lack of graphics used throughout the content 
+
+Each tester was asked questions including:
+* What website or application do users use when looking for maps?
+* How would you go about finding a forest on the "find a forest" page?
+* Do you understand the menu labels and what information would you expect to find under each item?
+* Could you identify which districts have maps available?
+* How would you look for a district or forest map that is not available?
+* Can you locate the prohibited tree cutting areas within each forest district?
+* Do you feel the content is overwhelming with information?
+
+They were also asked to complete several simple tasks relating to prohibited tree cutting areas. For these simple tasks, users were provided a scenario and then asked to locate information within the content for the following:
 * Forest district maps
 * Prohibited areas and restrictions
 * Roads and Highways
@@ -16,7 +34,7 @@ Each tester was asked questions based around finding a forest, forest maps, dist
 ## General outcome
 * All users primarily use Google Maps on their mobile devices when searching for maps outside the website.
 * All users suggested a search capability to search on keywords throughout the website.
-* Some users thought key or important information was sometimes often overlooked when located within bulleted lists. 
+* Some users thought key or important information was sometimes often overlooked and missed when located within bulleted lists. 
 * All users thought the use of more graphics would help make the information to be less overwhelming.
 
 
@@ -101,9 +119,8 @@ Each tester was asked questions based around finding a forest, forest maps, dist
 
 * All users looked for a link or menu item to buy a permit within the website.
 * All users understood the menu items and would not rename or rearrange them at this time.
-* One user was confused by the term "harvest" and did not know its meaning.
+* One user was confused by the term "harvest" and did not understand what it meant. This was also identified as an issue in previous user study sessions.
  
 **Recommendations:**
 
 * Remove the word "harvest" and replace with "cut" to avoid future user confusion.
-
