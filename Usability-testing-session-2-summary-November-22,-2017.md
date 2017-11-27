@@ -71,12 +71,12 @@ Each tester was asked questions based around finding a forest, forest maps, dist
 **Result: mostly successful**
 
 * All three users navigated to "Where to find your tree" menu item when starting their search for prohibited areas and restrictions.
-* One user used "control + f" (using find in browser) to find the word "stream" within the web page when tasked with identifying as a prohibited area.   
+* One user used "control + f" (using find in browser) to find the word "stream" within the web page when tasked with identifying a specific prohibited area.   
 * One user preferred the use of actual time instead of the term "daylight hours" for cutting times. For example 8:30am - 2:30pm.
 
 **Recommendations:**
 
-* Add a search capability on keywords throughout the website.
+* Add a search capability on keywords throughout the website with a results page.
 
 
 
