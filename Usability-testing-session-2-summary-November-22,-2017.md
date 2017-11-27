@@ -26,7 +26,7 @@ Each tester was asked questions including:
 * Can you locate the prohibited tree cutting areas within each forest district?
 * Do you feel the content is overwhelming with information?
 
-They were also asked to complete several simple tasks relating to prohibited tree cutting areas. For these simple tasks, users were provided a scenario and then asked to locate information within the content for the following:
+Users were also asked to complete several simple tasks relating to prohibited tree cutting areas. For these simple tasks, users were provided a scenario and then asked to locate information within the content for the following:
 * Forest district maps
 * Prohibited areas and restrictions
 * Roads and Highways
@@ -38,7 +38,9 @@ They were also asked to complete several simple tasks relating to prohibited tre
 * All users thought the use of more graphics would help make the information to be less overwhelming.
 
 
+
 # Results and insights
+
 
 
 ## Searching for a forest
