@@ -1,5 +1,5 @@
 # Purpose
-To test the find a forest search, forest district mapping and prohibited tree cutting areas within the forest
+To test the find a forest search and forest district maps along with the location of prohibited and restricted tree cutting areas within the forest
  
 ## Test session details
 * 4 testers scheduled.
