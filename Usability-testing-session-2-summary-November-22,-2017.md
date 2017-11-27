@@ -1,6 +1,5 @@
 # Purpose
-To test the initial menu, navigation, tree species page and tree cutting pages.
-Testing on national forest location and Christmas tree cutting areas near the user
+To test the find a forest search, forest district mapping and prohibited tree cutting areas within the forest
  
 ## Test session details
 * 4 testers scheduled.
