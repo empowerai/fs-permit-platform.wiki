@@ -1,6 +1,7 @@
 # Hypotheses tested
 * What website are people familiar with when it comes to maps? (see below)
-* How do people search for forests?* Do people understand the menu labels and the information found underneath them? YES!
+* How do people search for forests?
+* Do people understand the menu labels and the information found underneath them? YES!
 * Can people find forest district maps that are unavailable on our site? YES!
 * Do people see which areas of the forest districts are prohibited? NO!
 * Do people feel overwhelmed when viewing the page content? (see below)
