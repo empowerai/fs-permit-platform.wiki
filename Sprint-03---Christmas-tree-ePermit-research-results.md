@@ -1,5 +1,3 @@
-## Sprint 03 - Christmas tree ePermit research results
-
 # Hypotheses tested
 * What website are people familiar with when it comes to maps? (see below)
 * How do people search for forests?* Do people understand the menu labels and the information found underneath them? YES!
