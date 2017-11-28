@@ -13,7 +13,7 @@
 
 ## What website are people familiar with when it comes to maps?
 People tend to use Google Maps on their mobile phones when searching for directions or maps. Sometimes some people will search the web (via Google) when maps are unavailable.
-* I just used Google Maps this last weekend to find trailheads leading into the Mt. Hood National Forest. Although I could not find any topographic maps on the Mt. Hood website, I used Google Maps to get the coordinates and then searched Google using them for topo maps. It was tedious process that sometimes yielded no results.
+* _I just used Google Maps this last weekend to find trailheads leading into the Mt. Hood National Forest. Although I could not find any topographic maps on the Mt. Hood website, I used Google Maps to get the coordinates and then searched Google using them for topo maps. It was tedious process that sometimes yielded no results._
 
 
 ## How do people search for forests?
@@ -23,8 +23,8 @@ People in general search for a forest by name rather than city or state.
 
 ## Can people find forest district maps that are unavailable on our site?
 * One person was frustrated when selecting the "view larger map" links. When they clicked the link and the maps displayed in a modal dialog, it was the same size as the previous page with no new detail. 
-* It would be extremely helpful if you could zoom in/out when viewing the larger maps. I can't seem to read the highways and roads on some of these maps. If I could zoom in, it wouldn't be a problem.
-* You know what would be nice, is if you could find a map by using directions from your location. Say for example, I am in Detroit and travelling south, which forest is closest to me.
+* _It would be extremely helpful if you could zoom in/out when viewing the larger maps. I can't seem to read the highways and roads on some of these maps. If I could zoom in, it wouldn't be a problem._
+* _You know what would be nice, is if you could find a map by using directions from your location. Say for example, I am in Detroit and travelling south, which forest is closest to me._
 
 
 ## Do people see which areas of the forest districts are prohibited?
@@ -38,8 +38,8 @@ Yes. In general, people seemed to like the menu labels and the information found
 
 
 ## Do people feel overwhelmed when viewing the page content? 
-People often were confused and struggled with finding information contained within the page content.  they thought key or important information was sometimes often overlooked and missed when located within nested bulleted lists.
-* I completely missed that and would have most likely never read it since it was buried in the bullet list.
+People often were confused and struggled with finding information contained within the page content.  They thought key or important information was sometimes often overlooked and missed when located within nested bulleted lists.
+* _I completely missed that and would have most likely never read it since it was buried in the bullet list._
 
 
 ## Do people want to see more graphics within the content?
