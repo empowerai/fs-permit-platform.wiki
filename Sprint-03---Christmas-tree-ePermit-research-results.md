@@ -59,8 +59,8 @@ People consistently commented through the sessions that they would like to see m
 * _I would add some sort of graphics or visuals to enhance it. [Referring to the page information]_ 
 
 
-## Usability issues on the site in general
-There are several bugs and usability issues that need to be addressed.
+## Issues on the site in general
+There are several issues that should be addressed.
 
 * Lack of an integrated site search.
 * Lack of printing capabilities on available district maps.
