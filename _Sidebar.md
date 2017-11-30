@@ -1,16 +1,12 @@
-**Schedule**
-
+**Schedule**  
 [Usability testing research schedule](https://github.com/nciinc/fs-intake-module/wiki/Usability-testing-research-schedule)
 
-**Feedback**
-
+**Feedback**  
 [Design feedback email summary October 27, 2017](https://github.com/nciinc/fs-intake-module/wiki/Design-Feedback-Email-Summary---October-27,-2017)
 
 **Research Plans**  
 [Sprint 04 - Research plan](https://github.com/nciinc/fs-intake-module/wiki/Sprint-04---UT---Research-Plan)
 
-**Usability Testing**
-
-[Usability testing session 1 summary November 6, 2017](https://github.com/nciinc/fs-intake-module/wiki/Usability-testing-session-1-summary-November-6,-2017)
-
+**Usability Testing**  
+[Usability testing session 1 summary November 6, 2017](https://github.com/nciinc/fs-intake-module/wiki/Usability-testing-session-1-summary-November-6,-2017)  
 [Sprint 03 - Christmas tree ePermit research results November 22, 2017](https://github.com/nciinc/fs-intake-module/wiki/Sprint-03---Christmas-tree-ePermit-research-results)
