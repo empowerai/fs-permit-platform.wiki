@@ -75,9 +75,6 @@ Methods
 Participants
 Currently: 1 person who is familiar with the Christmas tree ePermit project and has enrolled in a previous session.
 
-Scheduling can be found here:
-[UT Schedule Calendar](https://calendar.google.com/calendarcid=Y29tcGNjLmNvbV9lY2c2bm4ybWYydDRwa2xwYmc1ZnRodmZsY0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
-
 Script  
 Coming soon…
 
