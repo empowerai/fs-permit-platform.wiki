@@ -11,3 +11,5 @@
 [Usability testing session 1 summary November 6, 2017](https://github.com/nciinc/fs-intake-module/wiki/Usability-testing-session-1-summary-November-6,-2017)  
 
 [Sprint 03 - Christmas tree ePermit research results November 22, 2017](https://github.com/nciinc/fs-intake-module/wiki/Sprint-03---Christmas-tree-ePermit-research-results)
+
+[Sprint 04 - Christmas tree ePermit research results December 04, 2017](https://github.com/nciinc/fs-intake-module/wiki/Sprint-04-Christmas-tree-ePermit-research-results)
