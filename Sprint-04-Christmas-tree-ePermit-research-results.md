@@ -73,8 +73,7 @@ One person noted the content on Arapaho and Roosevelt National Forests was missi
 * The "one tree equals one permit" language was unclear. 
 
 ## Header
-* The log in and create an account links in the header has been causing confusion during some of the testing. Some people assume you will have to log in to see the button and purchase a Christmas tree permit. This was made apparent when one person stated;  
-_ "So after I log in, is that when I can buy a permit?"_. 
+* The log in and create an account links in the header has been causing confusion during some of the testing. Some people assume you will have to log in to see the button and purchase a Christmas tree permit. This was made apparent when one person stated _"So after I log in, is that when I can buy a permit?"_. 
 
 
 ## Graphics and visual elements
