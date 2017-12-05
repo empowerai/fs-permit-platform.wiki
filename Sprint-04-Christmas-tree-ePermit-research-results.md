@@ -1,10 +1,10 @@
 # Hypotheses tested
-* How do people find the closest National Forests to them when they do not know the official forest name?
-* Do people understand the “rules to know” content?
-* How do people interact with the purchase permit form?
-* How do people expect to receive their permit(s)?
-* Are people finding important information, such as dates and times of the cutting season, where they expect to find it on the page?
-* Do people want to see more graphics within the content?  
+* How do people find the closest National Forests to them when they do not know the official forest name? (see below)
+* Do people understand the “rules to know” content? (see below)
+* How do people interact with the purchase permit form? (see below)
+* How do people expect to receive their permit(s)? (see below)
+* Are people finding important information, such as dates and times of the cutting season, where they expect to find it on the page? YES!
+* Do people want to see more graphics within the content? YES!
 
 ## Participants
 * Four people were unfamiliar with the Christmas tree permit application and were recruited from friends and family of the project. 
@@ -41,13 +41,13 @@ Four people did not know that they would receive their permit via email once the
 * _"I'd imagine it gets sent in some sort of email., or you could print it out after purchasing right?" [after being asked about how the person would receive their permit]_
 
 ## Are people finding important information, such as dates and times of the cutting season, where they expect to find it on the page?
-Similar to other usability studies, the six people in this study identified the cutting season’s dates and times, cutting locations, and hours of operation as information they wanted to know as soon as they visited the website.  All people found the information where they expected to see it. One piece of information five users identified as missing was how to buy their permit.
+Yes they are! Similar to other usability studies, the six people in this study identified the cutting season’s dates and times, cutting locations, and hours of operation as information they wanted to know as soon as they visited the website.  All people found the information where they expected to see it. One piece of information five users identified as missing was how to buy their permit.
 One person was confused by the term ‘daylight hours’ and wanted to know the specific hours of operation. Another person understood the term ‘daylight hours’ but questioned if the forest was open at that time.
 * _"If I can't see to get around, I shouldn't be cutting a tree!"_  
 * _"And that's where it is..so that makes sense." [referring to the dates, times and hours of operation]_
 
 ## Do people want to see more graphics within the content? 
-Just like the previous usability tests, people consistently commented through the sessions that they would like to see more graphics on the pages. Some thought it would be especially beneficial when placing emphasis on key points and information that had a "need to know."
+YES! Just like the previous usability tests, people consistently commented through the sessions that they would like to see more graphics on the pages. Some thought it would be especially beneficial when placing emphasis on key points and information that had a "need to know."
 
 Six people wanted to see the full picture of a tree as well as the branch and needles when reviewing content in the How to Choose Your Tree section. They believed this would help them identify the proper tree.
 
