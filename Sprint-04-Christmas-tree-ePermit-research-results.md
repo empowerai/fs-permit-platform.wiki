@@ -4,8 +4,7 @@
 * How do people interact with the purchase permit form?
 * How do people expect to receive their permit(s)?
 * Are people finding important information, such as dates and times of the cutting season, where they expect to find it on the page?
-* Do people want to see more graphics within the content? 
-* What terminology on the forest-specific information pages is confusing people?  
+* Do people want to see more graphics within the content?  
 
 ## Participants
 * Four people were unfamiliar with the Christmas tree permit application and were recruited from friends and family of the project. 
@@ -48,30 +47,30 @@ One person was confused by the term ‘daylight hours’ and wanted to know the 
 * _"And that's where it is..so that makes sense." [referring to the dates, times and hours of operation]_
 
 ## Do people want to see more graphics within the content? 
-Just like the previous sprints, people consistently commented through the sessions that they would like to see more graphics on the pages. Some thought it would be especially beneficial when placing emphasis on key points and information that had a "need to know"
+Just like the previous usability tests, people consistently commented through the sessions that they would like to see more graphics on the pages. Some thought it would be especially beneficial when placing emphasis on key points and information that had a "need to know."
+
+Six people wanted to see the full picture of a tree as well as the branch and needles when reviewing content in the How to Choose Your Tree section. They believed this would help them identify the proper tree.
+
 * _"Maybe add some really easy graphics, nothing fancy, like what is displayed here to show where to measure a tree." [when reviewing the "When you cut" section]_
 * _"Maybe add line drawings of an axe, rope, etc, things you would need to cut trees."_
-
-
-## What terminology on the forest-specific information pages is confusing people?
 
 
 ## Issues on the site in general
 There are several issues that should be addressed.
 
 * Browser back button returns user to "find a forest" page
-* Lack of summary page on permit purchase form
+* Missing summary page on permit purchase form
+* Highlight that people will receive their permits via email
+* Lack of easy-to-find, simple text-based instructions or graphics for measuring tree diameter and height
 
-There were two notable issues that appeared while people were performing a task exercise after testing the purchase permit form usability. People were asked to return back to the website and locate the size limitations for cutting a tree after in the Arapaho/Roosevelt National Forest. 
-
-First, there is currently no size limitation defined within the content in the Arapaho/Roosevelt National Forest. One experienced person stated _"I know that when we go get our permit [in the Arapaho/Roosevelt National Forest], they say OK, the biggest tree you can cut is XXX feet tall."_. This caused some confusion since the person searched and thought they were overlooking the defined limitation which does not currently exist on the website.
-
+One person noted the content on Arapaho and Roosevelt National Forests was missing height limitations for cutting trees and wondered why this information was not on the site. This person has previously purchased Christmas tree permits and knew that rangers provided this information at the time of purchase. The site's lack of information about height restrictions caused concern, as this person thought they had overlooked an important rule. 
 
 # What problems were most severe
 
 ## Common language
-* Almost all people did not understand the language "from plantations and previously thinned stands of trees"  under the "rules to know" content. 
-
+* Almost all people did not understand the language "from plantations and previously thinned stands of trees"  under the "rules to know" content.
+* The term "daylight hours" for Mt. Hood confused two people.
+* The "one tree equals one permit" language was unclear. 
 
 ## Header
 * The log in and create an account links in the header has been causing confusion during some of the testing. Some people assume you will have to log in to see the button and purchase a Christmas tree permit. This was made apparent when one person stated;  
