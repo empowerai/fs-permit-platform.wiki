@@ -21,9 +21,6 @@
 ||Since the application isn't finished yet, what would people like to see in the finished version?|
 ||What might keep people from using this website?|
 
-
-
-
 **Background**  
 We are in sprint 05 of application development and are continuing to work on the implementation of pay.gov in the permit purchase task flow. While working on completing the task flow, we are continuing to gather data from users about their expectations when purchasing Christmas tree permits. Also, we want to use this opportunity to test our website in general.
 
