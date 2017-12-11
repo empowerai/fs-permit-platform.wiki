@@ -3,7 +3,7 @@
 |**Evaluate**                                  |**Questions**                                                  |                                                                  
 |:-------------------------------------------- |:--------------------------------------------------------------|
 |Rules to know			               |What do people consider as rules?<br>What do people expect to see here?<br>Are people finding rules in specific sections?<br>Do people understand them?<br>Do people have suggestions for presenting them in a more meaningful way?<br>Do people think we are providing the right amount of detail on the rules to know?|
-|Permit purchase form                          |How will people interact with the form?<br><br>**Task**<br>Could you show me how you would buy a Christmas tree permit for 2 trees using this form?<br><br>**Is it clear**<br>Do people know they will be redirected to pay.gov to pay for their permits?<br>Do people know what the household limit is for permits?<br>Do people understand why an email address is required?<br>What do people think will happen clicking checkout?<br>If people cancelled their transactions, where would they expect to be redirected?|  
+|Permit purchase form                          |How will people interact with the form?<br>**Task**<br>Could you show me how you would buy a Christmas tree permit for 2 trees using this form?<br>Do people know they will be redirected to pay.gov to pay for their permits?<br>Do people know what the household limit is for permits?<br>Do people understand why an email address is required?<br>What do people think will happen clicking checkout?<br>If people cancelled their transactions, where would they expect to be redirected?|  
 
 ***
 
