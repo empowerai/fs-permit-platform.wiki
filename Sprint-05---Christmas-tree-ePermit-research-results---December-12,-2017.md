@@ -17,8 +17,8 @@
 For most people, searching for the forest rules is first on their list of things to do when arriving at the website. One person was more interested in the cutting dates than the rules, but said the rules would be right behind. All people were interested in the cost of the permits but usually wanted to find and review the rules before investigating the cost. Everyone agreed that purchasing the permit was the most important thing on the website, but would still like to review the rules before purchasing a permit.
 
 * _"What are the dates I am eligible to do it, how much does it cost and what are the restrictions."_
-* _"I want to know all the things that may impact my ability to get a Christmas tree."_
-* _"Probably the rules...I would want to know what I am getting in to". _
+* _"I want to know all the things that may impact my ability to get a Christmas tree."_  
+* _"Probably the rules...I would want to know what I am getting in to"._
 * _"I would like to know how much the permit costs. I've never done this before, so it would be nice to know how much it will cost me."_
 
 
@@ -45,8 +45,6 @@ Well, not really. Three people completely overlooked the text above the email in
 * _"Yes..but I would say it could be worded a little better." [reading the text above the email entry]
 
 
-
-
 ## Where do people expect to find instructions on displaying their permit after cutting a tree?
 People expected the display instructions for the permit to be a part of the actual permit. One person thought it would be another page included as a package when printing the actual permit. 
 * _"I could imagine it [Christmas tree permit] being a .pdf or something, with the first page being instructions on where to place it."_  
@@ -59,7 +57,7 @@ People expected the display instructions for the permit to be a part of the actu
 Yes, Yes, Yes. Like previous usability tests, all people thought the content needed graphics to break up the text and enhance key points of information. Two people suggested single color illustrations to help guide attention when reviewing the information.
 * _"Maybe add line drawings of an axe, rope, etc, things you would need to cut trees."_
 * _"Graphics would definitely help..it would be nice to have maybe a little illustration next to the rules."_
-* _"Maybe add a graphic to it. A visual next to it will help people understand it better." [when asked for suggestions on how to display the rules in a more meaningful way] 
+* _"Maybe add a graphic to it. A visual next to it will help people understand it better." [when asked for suggestions on how to display the rules in a more meaningful way]_ 
 
 
 ## Issues on the site in general
@@ -85,7 +83,7 @@ Lastly,  _"It does feel like you have to scroll a lot. It's very up and down hea
 
 ## Header
 * The log in and create an account links in the header has been causing confusion during some of the testing. Some people assume you will have to log in to see the button and purchase a Christmas tree permit. This was made apparent when one person stated;  
-_ "So after I log in, is that when I can buy a permit?"_. 
+_"So after I log in, is that when I can buy a permit?"_. 
 
 
 ## Graphics and visual elements
