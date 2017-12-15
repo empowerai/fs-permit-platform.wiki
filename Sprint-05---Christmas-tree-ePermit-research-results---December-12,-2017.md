@@ -70,11 +70,11 @@ There are several issues that should be addressed.
 
 There were three notable issues that appeared while people were in this group of usability testing sessions.
 
-First, the maps on the 'Find a forest' page all have different sizes. One person stated _"It would be nice if the maps were all similar looking..creating some harmony on the find a forest page."_ Another person suggested using thumbnails and allowing larger images to be viewed when clicked to help bring the maps to a uniform design. 
+First, the maps on the 'Find a forest' page all have different sizes making the page look off balanced. Several people have made comments on the lack of uniformity of the maps. One person stated _"It would be nice if the maps were all similar looking. Maybe creating some harmony on the find a forest page."_ Another person suggested using thumbnails and allowing larger images to be viewed when clicked to standardize the design. 
 
-Second, 
+The maps also have another issue. Some people overlook the map images as being a link and think the only way to select a forest is through the use of the search box.
 
-Lastly,  _"It does feel like you have to scroll a lot. It's very up and down heavy.."_
+Lastly, the length of the page causes the user to scroll for long durations. One person commented _"It does feel like you have to scroll a lot. It's very up and down heavy."_ 
 
 # What problems were most severe
 
