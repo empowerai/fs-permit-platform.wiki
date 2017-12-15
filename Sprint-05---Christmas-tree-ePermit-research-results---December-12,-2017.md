@@ -34,15 +34,16 @@ Most people thought a rule would be something that resulted in some sort of cons
 
 ## Where would people expect the "Purchase permit" button to be located?
 The results were split equally. Two people said they would like to see the permit purchase button on the top of the "Find a forest" page so they could choose any forest while on the permit purchase form page. The other two people expected it to be located at the bottom of the pages. One person said _"I would also have it under the contact us section again as well. On the site navigation."_. This would make it easily accessible from any page.
-* _"Probably at the bottom...because I assume that the person wants me to read all of this stuff before allowing me the chance to buy a permit."_  *_"The best place for it would be at the end so at least you'd have to go through the website to see everything."_
+* _"Probably at the bottom...because I assume that the person wants me to read all of this stuff before allowing me the chance to buy a permit."_  
+* _"The best place for it would be at the end so at least you'd have to go through the website to see everything."_
 
 
 
 ## Do people understand why an email address is required on the purchase permit form?
 Well, not really. Three people completely overlooked the text above the email indicating that it was needed to have their permit sent to. One person understood it, but thought the language did not signify it was used for permit delivery and thought it was more of an option.
 
-* _"Please enter your email address so that your permit(s) can be mailed to you...that makes it sound like an option."_
-* _"Yes..but I would say it could be worded a little better." [reading the text above the email entry]
+* _"Please enter your email address so that your permit(s) can be mailed to you...that makes it sound like an option."_  
+* _"Yes..but I would say it could be worded a little better." [reading the text above the email entry]_
 
 
 ## Where do people expect to find instructions on displaying their permit after cutting a tree?
@@ -55,8 +56,8 @@ People expected the display instructions for the permit to be a part of the actu
 
 ## Do people want to see more graphics within the content? 
 Yes, Yes, Yes. Like previous usability tests, all people thought the content needed graphics to break up the text and enhance key points of information. Two people suggested single color illustrations to help guide attention when reviewing the information.
-* _"Maybe add line drawings of an axe, rope, etc, things you would need to cut trees."_
-* _"Graphics would definitely help..it would be nice to have maybe a little illustration next to the rules."_
+* _"Maybe add line drawings of an axe, rope, etc, things you would need to cut trees."_ 
+* _"Graphics would definitely help..it would be nice to have maybe a little illustration next to the rules."_ 
 * _"Maybe add a graphic to it. A visual next to it will help people understand it better." [when asked for suggestions on how to display the rules in a more meaningful way]_ 
 
 
