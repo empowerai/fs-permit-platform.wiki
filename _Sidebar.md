@@ -15,3 +15,6 @@
 [Sprint 03 - Christmas tree ePermit research results November 22, 2017](https://github.com/nciinc/fs-intake-module/wiki/Sprint-03---Christmas-tree-ePermit-research-results)
 
 [Sprint 04 - Christmas tree ePermit research results December 04, 2017](https://github.com/nciinc/fs-intake-module/wiki/Sprint-04-Christmas-tree-ePermit-research-results)
+
+[Sprint 05 - Christmas tree ePermit research results December 12, 2017](https://github.com/nciinc/fs-intake-module/wiki/Sprint-05---Christmas-tree-ePermit-research-results---December-12,-2017)
+
