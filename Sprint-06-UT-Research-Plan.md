@@ -3,7 +3,7 @@
 |**Evaluate**                                  |**Questions**                                                  |                                                                  
 |:-------------------------------------------- |:--------------------------------------------------------------|
 |Rules to know			               |How will people interact with this page?<br>How will people know they are buying a Christmas tree permit from this page?<br>Do people understand how to select a different forest from within the website?<br>Do people find the maps beneficial when completing the 'find a forest' task?<br>What do people expect to see here if maps are included on the page?<br>DIs it clear that these maps are links?|
-|Permit purchase form                          |How will people interact with the form?<br>**Task**<br>Could you show me how you would buy a Christmas tree permit for 2 trees using this form?<br><br>Do people know they will be redirected to pay.gov to pay for their permits?<br>Do people know what the household limit is for permits?<br>Do people understand why an email address is required?<br>What do people think will happen clicking checkout?<br>If people cancelled their transactions, where would they expect to be redirected?|  
+|Permit purchase form                          |How will people interact with the form?<br>**Task**<br>Could you show me how you would buy a Christmas tree permit for 2 trees using this form?<br><br>**Is it clear**<br>Do people know they will be redirected to pay.gov to pay for their permits?<br>Do people know how much a permit costs?<br>Do people understand the different ways they can receive their permit<br>If people cancelled their transactions, where would they expect to be redirected?|  
 
 ***
 
