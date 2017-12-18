@@ -32,12 +32,12 @@ Most people thought a rule would be something that resulted in some sort of cons
 
 
 
-## Where would people expect the "Purchase permit" button to be located?
-The results were split equally. Two people said they would like to see the permit purchase button on the top of the "Find a forest" page so they could choose any forest while on the permit purchase form page. The other two people expected it to be located at the bottom of the pages. One person said _"I would also have it under the contact us section again as well. On the site navigation."_. This would make it easily accessible from any page.
+## Where would people expect the "Buy Permit" button to be located?
+The results were split equally. Two people said they expected it to be on the Find a Forest page. Two people expected it to be located at the bottom of all the pages. One person said _"I would also have it under the Contact Us section again as well. On the site navigation."_. This would make it easily accessible from any page.
 * _"Probably at the bottom...because I assume that the person wants me to read all of this stuff before allowing me the chance to buy a permit."_  
 * _"The best place for it would be at the end so at least you'd have to go through the website to see everything."_
 
-
+One person additionally suggested that it would be helpful to have the option to switch forests on the Buy Permit webpage instead of having to return to the Find a Forest webpage to choose a different forest.
 
 ## Do people understand why an email address is required on the purchase permit form?
 Well, not really. Three people completely overlooked the text above the email indicating that it was needed to have their permit sent to. One person understood it, but thought the language did not signify it was used for permit delivery and thought it was more of an option.
