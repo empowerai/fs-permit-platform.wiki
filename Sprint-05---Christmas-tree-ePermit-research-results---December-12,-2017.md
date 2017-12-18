@@ -37,7 +37,7 @@ The results were split equally. Two people said they expected it to be on the Fi
 * _"Probably at the bottom...because I assume that the person wants me to read all of this stuff before allowing me the chance to buy a permit."_  
 * _"The best place for it would be at the end so at least you'd have to go through the website to see everything."_
 
-One person additionally suggested that it would be helpful to have the option to switch forests on the Buy Permit webpage instead of having to return to the Find a Forest webpage to choose a different forest.
+One person also suggested that it would be helpful to have the option to switch forests on the Buy Permit webpage. 
 
 ## Do people understand why an email address is required on the purchase permit form?
 Well, not really. Three people completely overlooked the text above the email indicating that it was needed to have their permit sent to. One person understood it, but thought the language did not signify it was used for permit delivery and thought it was more of an option.
