@@ -74,7 +74,7 @@ First, the maps on the 'Find a forest' page all have different sizes making the 
 
 The maps also have another issue. Some people overlook the map images as being clickable and assume the only way to select a forest is through the use of the search box.
 
-Lastly, the length of the site's pages causes the user to scroll for long durations. One person commented _"It does feel like you have to scroll a lot. It's very up and down heavy."_ 
+Lastly, the length of the site's pages causes people to scroll for long durations. One person commented _"It does feel like you have to scroll a lot. It's very up and down heavy."_ 
 
 # What problems were most severe
 
