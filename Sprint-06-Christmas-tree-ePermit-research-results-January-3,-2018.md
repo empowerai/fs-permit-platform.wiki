@@ -1,9 +1,9 @@
 # Hypotheses tested
 
-* Do people know they are buying a Christmas tree permit from the 'Find a forest' page?  (NOT REALLY)
-* Do people find the maps to be helpful when finding a forest? (NOT REALLY)
-* Do people think the rules should be on the buy permit page? (YES)
-* Do people understand why an email address is required on the purchase permit form? (NOT REALLY)
+* Do people know they are buying a Christmas tree permit from the 'Find a forest' page?  (SEE BELOW)
+* Do people find the maps to be helpful when finding a forest? (SEE BELOW)
+* Do people think the rules should be on the buy permit page? YES!
+* Do people understand why an email address is required on the purchase permit form? (SEE BELOW)
 * If people cancelled their transactions, where would they expect to be redirected? (SEE BELOW)
 * Do people prefer the scrolling single page or multiple page application design? (SEE BELOW)
 * What email applications do most people use? (SEE BELOW)
@@ -24,7 +24,7 @@ Well, not really. When people who had never visited the website before and were 
 
 
 ## Do people find the maps to be helpful when finding a forest?
-Not really. One person found the maps to be useful as navigation and quickly identified them as links to specific forests. The other four people didn't find much value from them and missed associating them with hyperlinks. Three people felt the maps were too busy and bulky on the page. They suggested
+Well, not really. One person found the maps to be useful as navigation and quickly identified them as links to specific forests. The other four people didn't find much value from them and missed associating them with hyperlinks. Three people felt the maps were too busy and bulky on the page. They suggested
 presenting the maps in a uniformed pattern and visually define them as hyperlinks. One person suggested changing the forest names to 'Click here to view the XXX National Forest.'
 
 Two people wanted a list of National Forests, divided by state, so they could browse available forest options by state. Currently National Forests can be searched by entering a state, but people are not offered the option of viewing all forests located within each state. 
@@ -61,7 +61,7 @@ Three people expected to be redirected to the forest's information page after th
 * _"I would be redirected back to the front forest pages [referring to the find a forest page]. Because you have decided to change your mind at that point."_
 
 ## Do people prefer the scrolling single page or multiple page application design?
-Scrolling. Definitely the scrolling single page design. Most users mentioned they would view the website on a mobile device and preferred the single page design as a result. One person commented  "I like it easy on my phone...so the single scrolling page works." Most users recounted experiences of long page load times when navigating websites with multiple pages and getting lost in content when browsing from page to page. 
+Scrolling! Definitely the scrolling single page design. Most users mentioned they would view the website on a mobile device and preferred the single page design as a result. One person commented  "I like it easy on my phone...so the single scrolling page works." Most users recounted experiences of long page load times when navigating websites with multiple pages and getting lost in content when browsing from page to page. 
 
 * _"Absolutely a single page. No one likes to wait for another page to load....ever. It's ridiculous."_
 * _"Actually, I do prefer this kind. [referring to the single scrolling page design]..then you don't have any load times...some of them you start clicking through pages and you get into old wait mode…."_
