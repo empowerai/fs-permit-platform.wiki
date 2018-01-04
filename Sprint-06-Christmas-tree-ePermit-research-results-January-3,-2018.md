@@ -71,7 +71,7 @@ Scrolling! Definitely the scrolling single page design. Most people mentioned th
 All people had definite ideas on improvements they'd like to see, ranging from better graphics to additional content. Two people mentioned entering their zip code into the Search box on the Find a Forest page, so they could locate the closest national forest.
 
 * _"How about some pictures of some ….uhh…Christmas trees [laughing]?"_
-* _"What you have here is pretty good...but I guess a image of the full size tree wouldn't hurt."_
+* _"What you have here is pretty good...but I guess a image of the full size tree wouldn't hurt. [while reviewing the 'How to choose your tree' section]"_
 * _"Being able to print out the instructions [aka descriptions] and photos of these trees...images of the entire tree and just it's branches." [When reviewing the 'How to choose your tree' section]_
 
 ## What email applications do most people use? 
