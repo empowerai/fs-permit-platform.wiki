@@ -98,7 +98,7 @@ Second, two people were confused on which tree they had purchased a permit for, 
 
 Third, the title of the "How to choose your tree" menu item and section confused some people. They expected to have information on how to choose the right tree that meets their needs but felt the contents were more focused on how to identify your tree.<br><br>_"I think you could change the label to 'How to identify your tree' and it would make a little more sense. I was looking for information on how tall of a tree might fit in my home."_
 
-Lastly, all people believed they would have multiple payment options when buying their permit.<br><br>_"Do you get to pay with lots of different things when you go to the checkout?  Usually if I am at a website that I am not that familiar with, I use PayPal. I stopped giving out my credit card info a long time ago."_ when arriving at the buy permit page.<br><br>_"most websites offer PayPal as an alternative."_<br><br>Currently, there is no content indicating that the only payment accepted is credit cards.
+Lastly, all people believed they would have multiple payment options when buying their permit.<br><br>_"Do you get to pay with lots of different things when you go to the checkout?  Usually if I am at a website that I am not that familiar with, I use PayPal. I stopped giving out my credit card info a long time ago. [when arriving at the buy permit page]"_<br><br>_"Most websites offer PayPal as an alternative."_<br><br>Currently, there is no content indicating that the only payment accepted is credit cards.
 
 # What problems were most severe
 
