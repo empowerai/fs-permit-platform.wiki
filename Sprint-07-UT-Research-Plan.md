@@ -10,6 +10,7 @@
 |Confirmation Page                             |Do people understand what is required to make a permit valid when cutting their tree in the forest?<br>Do people know that digital copies of permits are not accepted?|
 |Email Confirmation                            |Do people think there is anything missing on the email confirmation page?|
 |**Research**<br>Site Maps                     |How often do people use site maps on websites if they are available?<br>Where do people expect to find the site map on a website?<br>Do most people use breadcrumbs for navigation?|
+|**Research**<br>Errors                        |Do people understand the error messaging provided when errors occur?<br>Do people know what to do if they receive an error they cannot fix themselves?<br>Do people know where to find help on errors they do not understand?| 
 |**Wrap-Up**	                               |	|
 | 	                                       |What do people expect to see in the off cutting season when visiting the website?|
 |	                                       |Are peoples expectations being met when it comes to information for Christmas tree permits?|
