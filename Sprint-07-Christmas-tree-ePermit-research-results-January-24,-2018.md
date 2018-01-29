@@ -27,7 +27,7 @@ They really like it! All people interviewed completely understood the overall pu
 
 
 ## Do people think the website is targeted more towards first-time or repeat users?
-Most people thought the website was targeted more towards the first-time user but felt that the experienced users would not be put off by the amount of content provided. One person said _"I definitely think there's a balance...especially when you could be holding people's hands [referring to first-time users] while going through the whole recital and stuff..but for the experienced user that would be totally annoying."_
+Most people thought the website was targeted more towards the first-time user but felt that the experienced users would not be put off by the amount of content provided. 
 
 * _"Let's see..I think it's kind of a balance of ..I think it's hard for me to say since I have some experience with it, so some of it does feel like people who have done it before sort of know the limitations and the windows of when you can do it...so there is some familiarity...it doesn't feel like it's giving you too much information. It would be annoying to someone who has already done this..so I think maybe both."_
 * _"I think it's fine for the first time user."_
@@ -81,23 +81,21 @@ Yes. People understood what to do if they received an error message for somethin
 
 Four notable issues appeared during usability testing and should be addressed.
 
-* Pre permit purchase tree selection
+* Pre-permit purchase tree selection
 * Site map
 * Cutting area times and dates
 * Review and submit button on pay.gov mock form
 
 First, the issue of people thinking they have to select a tree before purchasing a permit appeared again. One person stated<br><br>_"I would probably choose a Douglas Fir since that is what I usually get. [when talking through purchasing a permit]..and I would probably choose 3 of those.."_<br><br>
 
-Second, two people were confused on which tree they had purchased a permit for, after they had completed the purchase permit process. They believed they had missed or somehow overlooked the option of specifying the type of tree they were going to cut down within the forest. This is most likely because of the lack of content explaining the permit will allow any of the non-prohibited trees to be cut within the forest and because of the section that outlines the various tree species available for cutting. 
+Second, most people did not know what a site map was or how they would use it to navigate the website. 
 
-Third, the title of the "How to choose your tree" menu item and section confused some people. They expected to have information on how to choose the right tree that meets their needs but felt the contents were more focused on how to identify your tree.<br><br>_"I think you could change the label to 'How to identify your tree' and it would make a little more sense. I was looking for information on how tall of a tree might fit in my home."_
+Third, people who visited the Arapaho-Roosevelt National Forest guidelines page were confused by the cutting area times and dates. They believed that the dates and times were mistakenly repeated, instead of being truly different for various districts in the forest. After examining the site more closely, one person said<br><br>_"Oh, I did not catch that..."_<br><br>
 
-Lastly, all people believed they would have multiple payment options when buying their permit.<br><br>_"Do you get to pay with lots of different things when you go to the checkout?  Usually if I am at a website that I am not that familiar with, I use PayPal. I stopped giving out my credit card info a long time ago. [when arriving at the buy permit page]"_<br><br>_"Most websites offer PayPal as an alternative."_<br><br>Currently, there is no content indicating that the only payment accepted is credit cards.
+Lastly, two people expected to be able to review their information before submission on the pay.gov page. The confusion stemmed from the button, which says 'review and submit.' People expected a separate webpage that would allow them to review the information before submitting. 
 
 # What problems were most severe
 
 ## Missing content
-* Most people were unaware that the permit was only valid if printed. They all mentioned downloading the permit to their phones for use during their trip to the National Forest. 
-
-# Better defined entry point into the Christmas Tree Module
-* The entry point into the module, which is currently the find a forest page, needs content that makes clear the module is for buying Christmas tree permits. 
+* Simpler presentation of cutting dates and times
+The cutting dates and times listed on the forest guidelines pages need a simpler and cleaner presentation so people can more easily scan and digest the time sensitive information. Arapaho-Roosevelt National Forest causes more confusion than others, largely because it has multiple districts with multiple cutting times that do not overlap.  
