@@ -30,7 +30,7 @@ They really like it! All people interviewed completely understood the overall pu
 Most people thought the website was targeted more towards the first-time user but felt that the experienced users would not be put off by the amount of content provided. 
 
 * _"Let's see..I think it's kind of a balance of ..I think it's hard for me to say since I have some experience with it, so some of it does feel like people who have done it before sort of know the limitations and the windows of when you can do it...so there is some familiarity...it doesn't feel like it's giving you too much information. It would be annoying to someone who has already done this..so I think maybe both."_
-* _"I think it's fine for the first time user."_
+* _"I think it's fine for the first-time user."_
 * _"I would lean more towards the first-time user. There is a lot of useful data here."_
 * _"Yeah I think it's pretty easy, I mean first-time users......it's no different from anything else you buy online."_
 
