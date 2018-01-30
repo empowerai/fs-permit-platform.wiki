@@ -96,6 +96,6 @@ Lastly, two people expected to be able to review their information before submis
 
 # What problems were most severe
 
-## Missing content
+## Cleaner content
 * Simpler presentation of cutting dates and times
 The cutting dates and times listed on the forest guidelines pages need a simpler and cleaner presentation so people can more easily scan and digest the time sensitive information. Arapaho-Roosevelt National Forest causes more confusion than others, largely because it has multiple districts with multiple cutting times that do not overlap.  
