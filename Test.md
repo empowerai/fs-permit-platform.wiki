@@ -1,3 +1,3 @@
 |                                              |**Questions**                                                  |                                                                  
 |:-------------------------------------------- |:--------------------------------------------------------------|
-|     White bark Pine               | <img src="https://forest-service-trees-staging.app.cloud.gov/assets/img/pacific-silver-fir.jpg" />                        |
+|     White bark Pine               |     ![test](/nciinc/fs-permit-platform/blob/sprint-9-development/frontend/src/assets/img/engelmann-spruce.jpg)   |
