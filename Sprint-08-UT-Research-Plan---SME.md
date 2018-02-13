@@ -2,9 +2,9 @@
 
 |                                              |**Questions**                                                  |                                                                  
 |:-------------------------------------------- |:--------------------------------------------------------------|
-|**Research**<br>Reporting                     |Do Forest Service employees find the reporting functionality to be useful?|
-|                                              |Does the reporting functionality provide the Forest Service employees with the information they need to:<br>Validate permits by ID?<br>Summarize forest permit sales within a specified date range?|
-|**Research**<br>Permit Sales                  		       |What Christmas tree permit information do Forest Service employees think is missing from the website?|
+|**Research**<br>Reporting                     |Do Forest Service staff find the reporting functionality to be useful?|
+|                                              |Does the reporting functionality provide the Forest Service staff with the information they need to:<br>Validate permits by ID?<br>Summarize forest permit sales within a specified date range?|
+|**Research**<br>Permit Sales                  		       |What Christmas tree permit information do Forest Service staff think is missing from the website?|
 |**Research**<br>Dates and Times                               |Do the Forest Service staff think the dates and times are appropriately associated with the proper cutting areas and/or ranger districts?|
 |**Research**<br>Rules                                         |Does the Forest Service staff think the rules are accurate for their forest and does the page design draw attention to the importance of the rules?|
 
