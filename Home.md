@@ -25,3 +25,5 @@
 [Sprint 07 - Research plan](https://github.com/nciinc/fs-permit-platform/wiki/Sprint-07-UT-Research-Plan)
 
 [Sprint 07 - Christmas tree ePermit research results - January 24, 2018](https://github.com/nciinc/fs-permit-platform/wiki/Sprint-07-Christmas-tree-ePermit-research-results-January-24,-2018)
+
+[Sprint 08 - Research plan - SME](https://github.com/nciinc/fs-permit-platform/wiki/Sprint-08-UT-Research-Plan---SME)
