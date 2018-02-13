@@ -13,7 +13,7 @@
 
 [Sprint 07 - research plan](https://github.com/nciinc/fs-permit-platform/wiki/Sprint-07-UT-Research-Plan)
 
-[Sprint 07 - research plan](https://github.com/nciinc/fs-permit-platform/wiki/Sprint-08-UT-Research-Plan---SME)
+[Sprint 08 - research plan - SME](https://github.com/nciinc/fs-permit-platform/wiki/Sprint-08-UT-Research-Plan---SME)
 
 
 **Usability Testing**  
