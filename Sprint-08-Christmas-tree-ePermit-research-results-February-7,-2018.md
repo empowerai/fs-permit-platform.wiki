@@ -23,7 +23,7 @@ within a certain date range. In this scenario, they felt the date range reportin
 * _"I think it would be useful for, say, a law enforcement or FPO that was out in the forest and came across someone they wanted to check. [referring to permit validation]"_
 * _"I guess with Christmas tree permits I would be looking by permit ID. [after being asked how they would use the reporting functionality]"_
 * _"Sometimes I do that as well...you know the timeline of it being bought vs. entered into the system where I could look it up. [referring to validating a permit that was recently sold and not updated in the TIMM system]"_
-* _"That doesn't always work...because our vendors sell a lot of permits and we don't put them in TIMM individually. We put them what is called a 'manual' permit so they are lumped under one name."_(referencing one potential problem with vendor bulk permit purchases and the online report)
+* _"That doesn't always work...because our vendors sell a lot of permits and we don't put them in TIMM individually. We put them what is called a 'manual' permit so they are lumped under one name. [referencing one potential problem with vendor bulk permit purchases and the online report]"_
 
 
 
@@ -81,11 +81,11 @@ One SME, while reviewing the rules of their forest, mentioned that current Chris
 
 All of the SMEs were confused about the language used when listing the rules for each forest. Others noted that certain rules didn't apply to their forest. Also, some rules might be important information to know, but not necessarily a 'rule' for their forest.
 
-* _"The stump must be 6 inches high or less. I'm pretty sure that's a rule that we have. It's a little awkward..it sounds like you're trying to shoot for 6 inches high."_
+* _"The stump must be 6 inches high or less. I'm pretty sure that's a rule that we have. It's a little awkward..it sounds like you're trying to shoot for 6 inches high."_
 * _"We allow chainsaws here."_
 * _"So we have different colors of paint for different reasons...so I would say just paint in general...might be a better way to word it."_
-* _"I thinks it's true...but I wouldn't call it a rule.[referring to the content that states safety is your responsibility]"_
-* _"OK, again, that's one that I'm not sure about. That's not a rule we have in the Red Feather Lakes cutting area.[referring to the content that states 100 feet of a trail, 200 feet of a campground or recreation site)
+* _"I thinks it's true...but I wouldn't call it a rule. [referring to the content that states safety is your responsibility]"_
+* _"OK, again, that's one that I'm not sure about. That's not a rule we have in the Red Feather Lakes cutting area.[referring to the content that states 100 feet of a trail, 200 feet of a campground or recreation site
 campground]"_
 
 **Email attachment of rules with permit**
